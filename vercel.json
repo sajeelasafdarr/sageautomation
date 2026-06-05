@@ -1,4 +1,6 @@
 {
   "version": 2,
-  "cleanUrls": true,
-  "trail
+  "routes": [
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
